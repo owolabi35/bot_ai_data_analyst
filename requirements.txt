@@ -1,0 +1,5 @@
+sqlalchemy
+langchain_ollama
+langchain_community
+langchain_core
+streamlit
